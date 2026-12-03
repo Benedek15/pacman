@@ -1,0 +1,6 @@
+# Minden kimarad, kivéve a Java forráskódot és a pályafájlokat
+*
+!*/
+!*.java
+!maps/*.txt
+!.gitignore
